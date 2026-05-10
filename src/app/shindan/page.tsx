@@ -301,6 +301,21 @@ export default function ShindanPage() {
             </div>
           </div>
 
+          {/* LINE CTA */}
+          <a
+            href="https://line.me/ti/p/-_HTVkpnwn"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block w-full py-4 rounded-xl text-center font-bold text-sm text-white transition-all hover:-translate-y-0.5"
+            style={{
+              background: "linear-gradient(90deg, #a855f7, #06b6d4)",
+              boxShadow: "0 0 16px rgba(168,85,247,0.5), 0 0 32px rgba(6,182,212,0.3)",
+            }}
+          >
+            <span className="inline-flex items-center justify-center w-6 h-6 bg-[#06C755] rounded-md text-[9px] font-black mr-2 align-middle">LINE</span>
+            あなたのタイプに合った戦略をヅナに相談する
+          </a>
+
           {/* Actions */}
           <div className="flex gap-3">
             <button
